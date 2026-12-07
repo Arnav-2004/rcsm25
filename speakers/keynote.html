@@ -734,6 +734,26 @@
               >
             </div>
 
+            <!-- Speaker 8-->
+             
+            <div class="speaker-slide">
+              <img
+                src="../image/speakers/Neha Asthana.jpeg"
+                alt="Neha Asthana"
+                class="speaker-image-slider"
+              />
+              <h4 class="speaker-name-slider">Neha Asthana</h4>
+              <p class="speaker-role-slider">
+                Identity Solution Architect, Abbott.
+              </p>
+              <a
+                href="#"
+                class="talk-detail-btn"
+                onclick="showSpeakerDetails(8)"
+                >Talk Detail</a
+              >
+            </div>
+
 
         </div>
 
@@ -1047,11 +1067,21 @@
           7: {
             name: "Mr. Manish Kumar",
             role: "Technical Lead, Mindlance Inc.",
-            talkTitle: "Comming Soon",  
-            abstract: "Comming Soon",  
+            talkTitle: "Performance-Driven Cloud Modernization: Event-Driven Architectures, Kafka Orchestration, and Scalable Microservices for Enterprise Systems",  
+            abstract: "Enterprise systems in banking, insurance, and public safety face growing pressure to process higher transaction volumes, maintain continuous availability, and adapt to evolving regulatory and business demands. This paper presents a practical architectural approach to modernizing such systems using cloud-native design on AWS and Azure. We describe how secure, horizontally scalable microservices can be combined with event-driven platforms built on Apache Kafka to orchestrate complex, multi-step workflows while preserving data integrity and auditability. We also discuss the modernization of legacy ETL pipelines through Python-based rearchitecture, including the migration strategies, incremental cutover patterns, and observability practices that reduce risk during transition. Drawing on enterprise deployments, we report performance outcomes including substantial reductions in processing time and improvements in system throughput, with platforms sustaining thousands of daily transactions at 24/7 availability. Beyond the technical design, we examine the organizational side of modernization: how engineering standards, code quality practices, and team mentoring affect delivery velocity and long-term maintainability. The paper concludes with lessons learned and a set of guidelines for architects seeking to build resilient, future-ready platforms that deliver measurable business value.",  
             linkedIn: "https://www.linkedin.com/in/manish-kumar84/",
             
           },
+
+           8: {
+            name: "Neha Asthana",
+            role: "Identity Solution Architect, Abbott.",
+            talkTitle: "Architecting Scalable Identity Governance at Enterprise Scale: Design Patterns and Lessons from SailPoint IdentityIQ Implementations",  
+            abstract: "Identity governance has become a central control in enterprise security, yet many organizations struggle to scale identity processes across heterogeneous systems, complex organizational structures, and evolving regulatory requirements. This talk presents architectural patterns and practical lessons from large-scale identity governance and administration (IGA) programs built on SailPoint IdentityIQ. It examines how to translate business requirements such as joiner-mover-leaver automation, role-based and attribute-based access, segregation of duties, and periodic certification into a secure and maintainable design. The discussion covers data model decisions, connector strategy for legacy and cloud applications, lifecycle event orchestration, and the trade-offs between centralized and federated governance models. It also addresses how architects can structure engineering teams and delivery pipelines to support continuous change without compromising audit readiness. Drawing on experience leading end-to-end implementations, the speaker shares common failure modes, performance and scalability considerations, and approaches for aligning technical controls with compliance and business stakeholders. Attendees will leave with a reference set of design principles and an evaluation framework they can apply to their own identity governance initiatives.",  
+            linkedIn: "https://www.linkedin.com/in/neha-asthana-bb65926a/",
+            
+          },
+
         };
 
         const speaker = speakerData[speakerId];
